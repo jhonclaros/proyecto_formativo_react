@@ -1,0 +1,110 @@
+.pagina-perfil {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.profile-tarjeta {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: #ffffff;
+  box-shadow: 0 20px 30px rgba(15, 23, 42, 0.08);
+}
+
+.profile-tarjeta h2,
+.profile-tarjeta h3 {
+  margin: 0 0 0.75rem;
+  color: #111827;
+}
+
+.profile-tarjeta p {
+  margin: 0;
+  line-height: 1.75;
+  color: #4B5563;
+}
+
+.cuadricula-perfil {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .cuadricula-perfil {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.profile-field label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.input {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #D1D5DB;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  font-size: 0.95rem;
+  color: #111827;
+}
+
+.input--readonly {
+  background: #F3F4F6;
+  color: #6B7280;
+  cursor: not-allowed;
+}
+
+.profile-actions {
+  margin-top: 1.5rem;
+}
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1rem;
+  border: none;
+  border-radius: 0.75rem;
+  background: #39A900;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.boton:hover {
+  background: #075B2B;
+}
+
+.password-tarjeta {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: #ffffff;
+  box-shadow: 0 20px 30px rgba(15, 23, 42, 0.08);
+}
+
+.password-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.password-row label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.password-actions {
+  margin-top: 1rem;
+}

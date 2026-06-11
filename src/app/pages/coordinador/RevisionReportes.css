@@ -1,0 +1,283 @@
+.revision-reportes {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.cabecera-revision h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.75rem;
+  color: #111827;
+}
+
+.cabecera-revision p {
+  margin: 0;
+  color: #4B5563;
+}
+
+.review-envoltura-tabla {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 1rem;
+  box-shadow: 0 20px 30px rgba(15, 23, 42, 0.08);
+}
+
+.tabla-revision {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.tabla-revision th,
+.tabla-revision td {
+  padding: 1rem 1.5rem;
+  color: #4B5563;
+  text-align: left;
+}
+
+.tabla-revision th {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #6B7280;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.tabla-revision__row {
+  transition: background 0.15s ease;
+}
+
+.tabla-revision__row:hover {
+  background: #F9FAFB;
+}
+
+.tabla-revision__row td {
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.boton-enlace {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-weight: 600;
+  color: #39A900;
+  cursor: pointer;
+}
+
+.boton-enlace:hover {
+  color: #075B2B;
+}
+
+.telon-modal-revision {
+  position: fixed;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.5);
+  inset: 0;
+}
+
+.modal-revision {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 72rem;
+  max-height: calc(100vh - 2rem);
+  border-radius: 1rem;
+  background: #ffffff;
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.18);
+  overflow: hidden;
+}
+
+.modal-revision__header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-bottom: 1px solid #E5E7EB;
+  background: #ffffff;
+}
+
+.modal-revision__header h3 {
+  margin: 0;
+  color: #111827;
+}
+
+.modal-revision__status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  color: #F59E0B;
+}
+
+.modal-revision__content {
+  display: grid;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+@media (min-width: 768px) {
+  .modal-revision__content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.seccion-revision {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.25rem;
+  border: 1px solid #E5E7EB;
+  border-radius: 1rem;
+}
+
+.seccion-revision h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.seccion-revision__subtitle {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #6B7280;
+}
+
+.seccion-revision__panel {
+  min-height: 10rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: #F9FAFB;
+  color: #4B5563;
+}
+
+.seccion-revision__files {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: #F9FAFB;
+}
+
+.seccion-revision__file-icon {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #9CA3AF;
+}
+
+.seccion-revision__file-details {
+  flex: 1;
+}
+
+.seccion-revision__file-name {
+  margin: 0 0 0.25rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.seccion-revision__file-meta {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #6B7280;
+}
+
+.area-texto {
+  width: 100%;
+  min-height: 8rem;
+  padding: 1rem;
+  border: 1px solid #D1D5DB;
+  border-radius: 1rem;
+  background: #ffffff;
+  font-size: 0.95rem;
+  color: #111827;
+  resize: vertical;
+}
+
+.grupo-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.boton--secondary {
+  border-color: #D1D5DB;
+  background: #ffffff;
+  color: #374151;
+}
+
+.boton--secondary:hover {
+  background: #F3F4F6;
+}
+
+.boton--danger {
+  background: #DC2626;
+  color: #ffffff;
+}
+
+.boton--danger:hover {
+  background: #B91C1C;
+}
+
+.boton--primary {
+  background: #39A900;
+  color: #ffffff;
+}
+
+.boton--primary:hover {
+  background: #075B2B;
+}
+
+.modal-revision__footer {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  border-top: 1px solid #E5E7EB;
+  background: #ffffff;
+}
+
+@media (max-width: 480px) {
+  .modal-revision__footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .grupo-acciones {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .boton {
+    width: 100%;
+  }
+}

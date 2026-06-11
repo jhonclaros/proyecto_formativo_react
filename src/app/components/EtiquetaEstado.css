@@ -1,0 +1,38 @@
+/* Estilos para EtiquetaEstado */
+.estado-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.estado-pendiente {
+  background: #F5A800;
+  color: #fff;
+}
+
+.estado-enviado {
+  background: #007832;
+  color: #fff;
+}
+
+.estado-aprobado {
+  background: #39A900;
+  color: #fff;
+}
+
+.estado-rechazado {
+  background: #DC2626;
+  color: #fff;
+}
+
+.estado-borrador {
+  background: #9CA3AF;
+  color: #fff;
+}
+
+.estado-no-iniciado {
+  background: #E5E7EB;
+  color: #6B7280;
+}

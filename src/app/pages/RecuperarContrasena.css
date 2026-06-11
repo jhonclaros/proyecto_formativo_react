@@ -1,0 +1,125 @@
+.pagina-recuperar-contrasena {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 1rem;
+  background: linear-gradient(135deg, #00304D 0%, #007832 100%);
+}
+
+.contenedor-recuperar-contrasena {
+  width: 100%;
+  max-width: 28rem;
+}
+
+.marca-recuperar-contrasena {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.brand-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 5rem;
+  height: 5rem;
+  margin: 0 auto 1rem;
+  border-radius: 1.25rem;
+  background: #39A900;
+}
+
+.brand-badge span {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.forgot-password-titulo {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.forgot-password-tarjeta {
+  padding: 2rem;
+  border-radius: 2rem;
+  background: #ffffff;
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.18);
+}
+
+.forgot-password-tarjeta h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.75rem;
+  color: #111827;
+}
+
+.forgot-password-tarjeta p {
+  margin: 0 0 1.5rem;
+  line-height: 1.75;
+  color: #4B5563;
+}
+
+.grupo-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.grupo-formulario label {
+  font-weight: 600;
+  color: #111827;
+}
+
+.input {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #D1D5DB;
+  border-radius: 0.75rem;
+  font-size: 0.95rem;
+  color: #111827;
+}
+
+.boton {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: none;
+  border-radius: 0.75rem;
+  background: #39A900;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.boton:hover {
+  background: #075B2B;
+}
+
+.enlace-recuperar-contrasena {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: #007832;
+}
+
+.enlace-recuperar-contrasena:hover {
+  color: #39A900;
+}
+
+.estado-exito {
+  text-align: center;
+}
+
+.estado-exito h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.75rem;
+  color: #111827;
+}
+
+.estado-exito p {
+  margin: 0 0 1rem;
+  color: #4B5563;
+}

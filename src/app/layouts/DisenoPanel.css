@@ -1,0 +1,41 @@
+.diseno-panel {
+  display: flex;
+  min-height: 100vh;
+  background: #F4F6F9;
+}
+
+.diseno-panel__main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.diseno-panel__content {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+/* Móvil: sin margen (barra-lateral es capa-superpuesta) */
+.diseno-panel__main {
+  margin-left: 0;
+}
+
+/* Desktop: margen según estado del barra-lateral */
+@media (min-width: 1024px) {
+  .diseno-panel.barra-lateral-expanded .diseno-panel__main {
+    margin-left: 16rem;
+    transition: margin-left 0.3s ease;
+  }
+
+  .diseno-panel.barra-lateral-collapsed .diseno-panel__main {
+    margin-left: 5rem;
+    transition: margin-left 0.3s ease;
+  }
+
+  .diseno-panel__content {
+    padding: 1.5rem;
+  }
+}

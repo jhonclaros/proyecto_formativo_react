@@ -1,0 +1,181 @@
+/* Estilos convertidos desde Tailwind para PanelCoordinador */
+.panel-coordinador {
+  display: block;
+  gap: 1.5rem;
+}
+
+.page-header {
+  margin-bottom: 0.5rem;
+}
+
+.page-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.page-subtitle {
+  color: #4B5563;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.stat-card {
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.5rem;
+}
+
+.stat-icon.blue {
+  background: #3B82F6;
+}
+
+.stat-icon.green {
+  background: #39A900;
+}
+
+.stat-icon.yellow {
+  background: #F5A800;
+}
+
+.stat-icon.red {
+  background: #DC2626;
+}
+
+.stat-value {
+  margin-bottom: 0.25rem;
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: #4B5563;
+}
+
+.card {
+  border-radius: 0.5rem;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.link-primary {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #39A900;
+  text-decoration: none;
+}
+
+.link-primary:hover {
+  color: #007832;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dashboard-table__head {
+  border-bottom: 1px solid #E5E7EB;
+  background: #F9FAFB;
+}
+
+.dashboard-table__head th {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.75rem;
+  color: #6B7280;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.dashboard-table__row:hover {
+  background: #F3F4F6;
+}
+
+.dashboard-table td {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  color: #111827;
+}
+
+.link-primary:hover {
+  color: #007832;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  border-bottom: 1px solid #E5E7EB;
+  background: #F9FAFB;
+}
+
+th {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.75rem;
+  color: #6B7280;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  color: #111827;
+}
+
+tbody tr:hover {
+  background: #F3F4F6;
+}
+
+.small-link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #39A900;
+  text-decoration: none;
+}
+
+.small-link:hover {
+  color: #007832;
+}

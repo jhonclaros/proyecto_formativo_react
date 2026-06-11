@@ -1,0 +1,142 @@
+/* Estilos para PerfilCoordinador */
+.pagina-perfil {
+  display: block;
+  gap: 1.5rem;
+}
+
+.tarjeta {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  margin-top: 10px;
+  margin-bottom: 10px; 
+}
+
+@media (min-width:1024px) {
+  .tarjeta {
+    padding: 1.5rem;
+  }
+}
+
+.tarjeta-titulo {
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.tarjeta-subtitle {
+  font-size: 0.875rem;
+  color: #4B5563;
+}
+
+.cuadricula-formulario {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width:1024px) {
+  .cuadricula-formulario {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+.grupo-formulario label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.entrada-formulario {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border: 1px solid #D1D5DB;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.entrada-formulario[readonly] {
+  background: #F3F4F6;
+  color: #6B7280;
+  cursor: not-allowed;
+}
+
+.grupo-formulario.full-width {
+  grid-column: 1 / -1;
+}
+
+.acciones-formulario {
+  margin-top: 1.5rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #39A900;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #007832;
+}
+
+.btn-secondary {
+  background: #007832;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: #39A900;
+}
+
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.icon-small {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.icon-muted {
+  color: #6B7280;
+}
+
+.btn-primary:hover {
+  background: #007832;
+}
+
+.btn-secondary {
+  background: #007832;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: #39A900;
+}
+
+.password-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.section {
+  margin-bottom: 1rem;
+}
